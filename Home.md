@@ -1,6 +1,6 @@
 # What is Rubi?
 
-Rubi is a rule-based integrator with a broad set of currently over 6600 integration rules. If repeatedly applying correct transformations. If systematically applied, the integration rules provided here can determine the antiderivative of a wide variety of mathematical expressions. Organized as a decision tree based on the form of the integrand, the 6600+ rules Rubi uses can be viewed in human-readable form or downloaded in machine-readable form.
+Rubi is a rule-based integrator with a broad set of currently over 6600 integration rules. If systematically applied, the integration rules provided here can determine the antiderivative of a wide variety of mathematical expressions. Organized as a decision tree based on the form of the integrand, the 6600+ rules Rubi uses can be viewed in human-readable form or downloaded in machine-readable form.
 
 # What's the Hardest Problem Rubi Can Integrate?
 

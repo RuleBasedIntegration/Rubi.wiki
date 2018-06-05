@@ -11,5 +11,6 @@ Here is Alberts idea for re-typing integration rules:
 A typical generic integration rule:
 
 ```mma
-Int[(a_.+b_.x_)^m_.(c_.+d_.x_)^n_.,x_Symbol] := (GenericRule; Int["(a+bx)^m*(c+dx)^n",(a+bx)^m*(c+d*x)^n,x]) /; FreeQ[{a,b,c,d,m,n},x]
+Int[(a_.+b_.x_)^m_.(c_.+d_.x_)^n_.,x_Symbol] := 
+(GenericRule; Int["(a+bx)^m*(c+dx)^n",(a+bx)^m*(c+d*x)^n,x]) /; FreeQ[{a,b,c,d,m,n},x]
 ```

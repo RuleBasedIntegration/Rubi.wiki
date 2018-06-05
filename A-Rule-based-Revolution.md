@@ -7,7 +7,7 @@ Since the beginning of recorded history, mathematicians have been amassing mathe
 
 I am convinced much of mathematical knowledge can be organized into a rule-based decision tree that is unique and optimal.  Others have proposed similar such grandiose programs, but the rule-based paradigm actually makes it possible to accomplish it.  And this is not just armchair speculation.
 
-Over my almost 40-year career implementing computer algebra systems, I have been driven to the realization that rule-based systems are the optimal way to get optimal results.  This is not limited to my current focus: indefinite integration.  The ***muMath*** and ***Derive*** systems I co-authored are general purpose programs able to solve a broad range of problems.  Throughout their development these systems gained knowledge by the addition of new rules and the generalization of existing ones.
+Over my 40-year career implementing computer algebra systems, I have been driven to the realization that rule-based systems are the optimal way to get optimal results.  This is not limited to my current focus: indefinite integration.  The ***muMath*** and ***Derive*** systems I co-authored are general purpose programs able to solve a broad range of problems.  Throughout their development these systems gained knowledge by the addition of new rules and the generalization of existing ones.
 
 David Stoutemyer and I began the design and implementation of ***muMath*** in the late 1970s.  From the earliest versions, despite being limited to a 64 kilobyte address space, the system provided a mechanism for assigning rules to the property lists of functions and operators.  When an expression was being evaluated, the property list of its top-level function or operator was searched to see if there was a rule specifically for the expression's second-level function or operator.  If so, the rule was applied and the process repeated recursively until no more rules applied. 
 
@@ -17,7 +17,7 @@ Although crude by today's standards, this two-level pattern matching mechanism w
 
 To that end, I began implementing a **Ru**le-**b**ased **i**ntegrator, nicknamed ***Rubi***.  Currently it uses pattern matching to uniquely determine which of its over 6600 integration rules to apply to a given integrand.  Conceptually however, the system can be thought of as a simple rule-based decision tree.  This is what distinguishes ***Rubi*** from the conventional program code used by the majority of computer algebra systems to integrate expressions.
 
-Indefinite integration accounts for only a tiny fraction of all mathematical knowledge.  However, based on my experience implementing ***muMath*** and ***Derive***, I see no reason why much of the rest of mathematics cannot be organized as a rule-based decision tree as well.  Certainly much of analysis including equation solving, expression simplification, differentiation, summation, limits, etc. can be automated using this paradigm.
+Indefinite integration accounts for only a tiny fraction of all mathematical knowledge.  However, based on my experience implementing ***muMath***, ***Derive***, and now ***Rubi***, I see no reason why much of the rest of mathematics cannot be organized as a rule-based decision tree as well.  Certainly much of analysis including equation solving, expression simplification, differentiation, summation, limits, etc. can be automated using this paradigm.
 
 ## It's Desirable
 
@@ -29,11 +29,11 @@ So assuming a discipline of mathematics can be reduced to a rule-based decision 
 
 * A rule-based system solves problems by evaluating predicate tests in a decision tree to determine the appropriate rule to apply.  For a balanced tree having *n* rules, log<sub>2</sub> *n* test evaluations are required to select the appropriate rule.  For example, since ***Rubi 4.15*** has 6,662 rules in a relatively balanced tree, it only needs to evaluate 12.7 tests on average to select an integration rule.
 
-To fully solve a problem several such applications may be required.  For example, ***Rubi*** uses over 400,000 rule applications to integrate the 70,000+ problems in its test suite, for an average of 5.56 applications per problem. 
+To fully solve a problem several such applications may be required.  For example, ***Rubi*** uses over 427,867 rule applications to integrate the 71,183 problems in its test suite, for an average of about 6 applications per problem. 
 
-Therefore, only about 70 (12.7 x 5.56) tests are required to fully integrate a typical problem in the test suite.  What's more, the tests are fast and easy to perform.  For example, common in ***Rubi*** are tests to determine if an exponent is an integer, fraction or symbolic; or if the discriminant of a quadratic (*b*<sup>2</sup>-4*ac*) is positive, negative or of unknown sign. 
+Therefore, only about 76 (=12.7 x 6) tests are required to fully integrate a typical problem in the test suite.  What's more, the tests are fast and easy to perform.  For example, common in ***Rubi*** are tests to determine if an exponent is an integer, fraction or symbolic; or if the discriminant of a quadratic (*b*<sup>2</sup>-4*ac*) is positive, negative or of unknown sign. 
 
-But since ***Rubi 4.15*** is slowed down by its use of pattern matching to search down a list of over 6,600 rules, it is only able to integrate expressions at roughly the same rate as ***Mathematica***'s built-in integrator.  However, the forthcoming version 5 of ***Rubi*** uses the highly efficient *if-then-else* control construct instead of pattern matching to select rules.  Preliminary testing indicates ***Rubi 5*** integrates expressions almost 2 orders of magnitude *faster* than ***Rubi 4.15*** or ***Mathematica***.
+But since ***Rubi 4.15*** is slowed down by its use of pattern matching to search down a list of over 6,600 rules, it is only able to integrate expressions at roughly the same rate as ***Mathematica***'s built-in integrator.  However, the forthcoming version 5 of ***Rubi*** uses the highly efficient *if-then-else* control construct instead of pattern matching to select rules.  Preliminary testing indicates ***Rubi 5*** will integrate expressions almost 2 orders of magnitude *faster* than ***Rubi 4.15*** or ***Mathematica***.
 
 * Since virtually all computer algebra systems provide an *if-then-else* control construct, it will be relatively easy to port ***Rubi 5*** to a variety of such systems.  Already written are programs that automatically translate *if-then-else* decision trees written in ***Mathematica*** into ***Maple*** code and into ***Maxima*** code.
 
@@ -43,7 +43,7 @@ But since ***Rubi 4.15*** is slowed down by its use of pattern matching to searc
 
 All the integration rules, test suite problems and results demonstrating the above benefits are freely available on [Rubi's website](http://www.apmaths.uwo.ca/~arich/) and on GitHub's [RuleBasedIntegration/Rubi webpage](https://github.com/RuleBasedIntegration/Rubi).
 
-## It's For Real
+## Rule-based Decision Trees Uniquely Exist
 
 Finally it should be noted that ***Rubi*** is an ever improving, but imperfect, model of the actual integration decision tree existing in some Platonic sense.  In the same way, software simulating a hurricane is just an imperfect model of the actual hurricane blowing in the physical world.  So ***Rubi*** may be just a model, but she's a darn good-looking one.
 

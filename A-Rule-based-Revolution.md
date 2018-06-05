@@ -1,0 +1,13 @@
+## Organizing Mathematical Knowledge as a Rule based Decision Tree
+### Albert D. Rich, Originator of Rubi
+
+Since the beginning of recorded history, mathematicians have been amassing mathematical truths at an ever greater rate and into ever more esoteric realms.  However, this vast amount of knowledge has not been systematically organized so the precise formula required to solve a particular problem can easily be found.  It's like leaves scattered on a lawn, rather than organized into a heavily branched tree with each leaf attached to the appropriate limb. 
+
+## It's Feasible
+I am convinced much of mathematical knowledge can be organized into a rule-based decision tree that is unique and optimal.  Others have proposed similar such grandiose programs, but the rule-based paradigm actually makes it possible to accomplish it.  And this is not just armchair speculation.
+
+Over my almost 40-year career implementing computer algebra systems, I have been driven to the realization that rule-based systems are the optimal way to get optimal results.  This is not limited to my current focus: indefinite integration.  The ***muMath*** and ***Derive*** systems I co-authored are general purpose programs able to solve a broad range of problems.  Throughout their development these systems gained knowledge by the addition of new rules and the generalization of existing ones.
+
+David Stoutemyer and I began the design and implementation of ***muMath*** in the late 1970s.  From the earliest versions, despite being limited to a 64 kilobyte address space, the system provided a mechanism for assigning rules to the property lists of functions and operators.  When an expression was being evaluated, the property list of its top-level function or operator was searched to see if there was a rule specifically for the expression's second-level function or operator.  If so, the rule was applied and the process repeated recursively until no more rules applied. 
+
+Although crude by today's standards, this two-level pattern matching mechanism was used extensively in the implementation of ***muMath***.  Also its modularity and simplicity allowed users to add their own rules to the system.  ***Derive*** was also heavily dependent on rules to simplify, solve and integrate expressions; but the rules were "hard wired" in programming code.  Although more powerful than ***muMath***, ***Derive*** was sometimes criticized for not allowing users to define their own rules for built-in functions and operators. 

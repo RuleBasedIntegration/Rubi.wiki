@@ -1,11 +1,13 @@
-- [What is Rubi?](Home)
-- [Installation and Usage](Usage)
-- [Integration Tests](Test)
-- [Integration Rules](Rules)
-- [Test Problems](Test-Problems)
-- [Test Results](Test-Results)
-- [A Rule based Revolution](A-Rule-based-Revolution)
+# General
 
-# Development
+- [About this Wiki](Home.md)
+- [Dev Scrape-Sheet](Dev-Scrape-Sheet.md)
 
-- [Dev Scrape-Sheet](Dev-Scrape-Sheet)
+# Engine
+
+- [Faster DownValues](Fast-DownValues.md)
+- [Running Test Suite](Running-Test-Suite.md)
+
+# Interface
+
+- [Building Rubi Package](Building-Rubi-Package.md)

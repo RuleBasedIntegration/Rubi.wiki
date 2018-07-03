@@ -1,13 +1,13 @@
 # General
 
-- [About this Wiki](Home.md)
-- [Dev Scrape-Sheet](Dev-Scrape-Sheet.md)
+- [About this Wiki](Home)
+- [Dev Scrape-Sheet](Dev-Scrape-Sheet)
 
 # Engine
 
-- [Faster DownValues](Fast-DownValues.md)
-- [Running Test Suite](Running-Test-Suite.md)
+- [Faster DownValues](Fast-DownValues)
+- [Running Test Suite](Running-Test-Suite)
 
 # Interface
 
-- [Building Rubi Package](Building-Rubi-Package.md)
+- [Building Rubi Package](Building-Rubi-Package)

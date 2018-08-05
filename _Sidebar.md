@@ -1,6 +1,6 @@
 # General
 
-- [About this Wiki](Home)
+- [Home](Home)
 - [Dev Scrape-Sheet](Dev-Scrape-Sheet)
 
 # Engine
